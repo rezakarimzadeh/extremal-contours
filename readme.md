@@ -94,7 +94,7 @@ If you use or build upon this work, please cite:
 ```bibtex
 @article{karimzadeh2025extremalcontours,
   title   = {Extremal Contours: Gradient-driven contours for compact visual attribution},
-  author  = {Reza Karimzadeh1, Albert Alonso1, Frans Zdyb, Julius B. Kirkegaard, and Bulat Ibragimov},
+  author  = {Reza Karimzadeh, Albert Alonso, Frans Zdyb, Julius B. Kirkegaard, and Bulat Ibragimov},
   journal = {arXiv preprint arXiv:2511.01411},
   year    = {2025},
   url     = {https://arxiv.org/pdf/2511.01411}
